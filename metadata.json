@@ -1,0 +1,7 @@
+{
+  "name": "Tôi Là Dân Hóc Môn",
+  "description": "A comprehensive map-based application to discover food and entertainment spots in Hóc Môn, featuring direct contact links and navigation.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
